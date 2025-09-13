@@ -166,9 +166,9 @@ export const MobileBetterGame: React.FC = () => {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-field-green to-pitch-green flex flex-col relative">
+    <div className="min-h-screen bg-pastel-gradient flex flex-col relative">
       {/* Compact Header */}
-      <div className="bg-gray-900/95 text-white p-3 shadow-lg backdrop-blur-sm">
+      <div className="bg-white/95 text-gray-800 p-3 shadow-lg backdrop-blur-sm border-b-2 border-pastel-purple">
         <div className="flex items-center justify-between">
           <div className="flex items-center gap-2">
             <Trophy className="w-5 h-5 text-gold" />
@@ -176,11 +176,11 @@ export const MobileBetterGame: React.FC = () => {
           </div>
           <div className="flex gap-4 text-sm">
             <div className="text-center">
-              <p className="text-gold font-bold text-lg">{playerDeck.length + (playerCard ? 1 : 0)}</p>
+              <p className="text-purple-600 font-bold text-lg">{playerDeck.length + (playerCard ? 1 : 0)}</p>
               <p className="text-xs text-gray-400">You</p>
             </div>
             <div className="text-center">
-              <p className="text-silver font-bold text-lg">{computerDeck.length + (computerCard ? 1 : 0)}</p>
+              <p className="text-blue-600 font-bold text-lg">{computerDeck.length + (computerCard ? 1 : 0)}</p>
               <p className="text-xs text-gray-400">CPU</p>
             </div>
           </div>
@@ -193,7 +193,7 @@ export const MobileBetterGame: React.FC = () => {
           <div className="p-3">
             <div className="flex items-center justify-between">
               <div className="flex items-center gap-3">
-                <div className="w-14 h-14 bg-gradient-to-br from-pitch-green to-field-green rounded-lg flex items-center justify-center">
+                <div className="w-14 h-14 bg-gradient-to-br from-pastel-lavender to-pastel-blue rounded-lg flex items-center justify-center">
                   <img
                     src={computerCard.image}
                     alt={computerCard.name}

@@ -135,7 +135,7 @@ export const Game: React.FC = () => {
   }, [isPlayerTurn, gameState]);
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-field-green to-pitch-green p-4 sm:p-8">
+    <div className="min-h-screen bg-pastel-gradient p-4 sm:p-8">
       <div className="max-w-7xl mx-auto">
         <div className="text-center mb-4 sm:mb-8">
           <h1 className="text-2xl sm:text-4xl lg:text-5xl font-bold text-white mb-2 flex items-center justify-center gap-2 sm:gap-3">
@@ -151,8 +151,8 @@ export const Game: React.FC = () => {
           <CardContent className="p-3 sm:p-4">
             <div className="flex justify-between items-center gap-2">
               <div className="text-center">
-                <p className="text-xs sm:text-sm text-gray-400">Your Cards</p>
-                <p className="text-xl sm:text-3xl font-bold text-gold">{playerDeck.length + (playerCard ? 1 : 0)}</p>
+                <p className="text-xs sm:text-sm text-gray-600">Your Cards</p>
+                <p className="text-xl sm:text-3xl font-bold text-purple-600">{playerDeck.length + (playerCard ? 1 : 0)}</p>
               </div>
               <div className="text-center flex-1">
                 {gameState === 'gameOver' ? (
@@ -184,8 +184,8 @@ export const Game: React.FC = () => {
                 )}
               </div>
               <div className="text-center">
-                <p className="text-xs sm:text-sm text-gray-400">Computer</p>
-                <p className="text-xl sm:text-3xl font-bold text-silver">{computerDeck.length + (computerCard ? 1 : 0)}</p>
+                <p className="text-xs sm:text-sm text-gray-600">Computer</p>
+                <p className="text-xl sm:text-3xl font-bold text-blue-600">{computerDeck.length + (computerCard ? 1 : 0)}</p>
               </div>
             </div>
           </CardContent>

@@ -48,12 +48,12 @@ export const PlayerCard: React.FC<PlayerCardProps> = ({
   };
 
   return (
-    <Card className={`w-full max-w-[320px] sm:w-80 ${isWinner ? 'ring-4 ring-gold animate-pulse' : ''} bg-gradient-to-br from-gray-900 to-gray-800 text-white`}>
+    <Card className={`w-full max-w-[320px] sm:w-80 ${isWinner ? 'ring-4 ring-purple-400 animate-pulse' : ''} bg-white shadow-xl border-2 border-pastel-purple`}>
       <CardHeader className="pb-2 p-4 sm:p-6">
         <div className="flex justify-between items-start gap-2">
           <div className="flex-1 min-w-0">
-            <CardTitle className="text-lg sm:text-2xl font-bold truncate">{player.name}</CardTitle>
-            <p className="text-xs sm:text-sm text-gray-400 truncate">{player.team}</p>
+            <CardTitle className="text-lg sm:text-2xl font-bold truncate text-gray-800">{player.name}</CardTitle>
+            <p className="text-xs sm:text-sm text-gray-600 truncate">{player.team}</p>
             <p className="text-xs text-gray-500">{player.nationality} • {player.position}</p>
           </div>
           <div className={`text-2xl sm:text-3xl font-bold rounded-lg px-2 sm:px-3 py-1 ${getStatColor(player.overall)}`}>
@@ -62,7 +62,7 @@ export const PlayerCard: React.FC<PlayerCardProps> = ({
         </div>
       </CardHeader>
       <CardContent className="p-4 sm:p-6 pt-0">
-        <div className="mb-3 sm:mb-4 h-32 sm:h-48 bg-gradient-to-br from-pitch-green to-field-green rounded-lg flex items-center justify-center">
+        <div className="mb-3 sm:mb-4 h-32 sm:h-48 bg-gradient-to-br from-pastel-lavender to-pastel-blue rounded-lg flex items-center justify-center">
           <img
             src={player.image}
             alt={player.name}
