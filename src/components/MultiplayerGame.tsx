@@ -34,7 +34,8 @@ export const MultiplayerGame: React.FC = () => {
 
   useEffect(() => {
     // Connect to Socket.io server
-    const newSocket = io('http://localhost:3001');
+    const socketUrl = process.env.REACT_APP_SOCKET_URL || 'http://localhost:3001';
+    const newSocket = io(socketUrl);
     setSocket(newSocket);
 
     newSocket.on('connect', () => {
